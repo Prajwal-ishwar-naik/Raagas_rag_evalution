@@ -1,0 +1,43 @@
+[
+  {
+    "question": "When unused annual leave days expire if not used by March 31?",
+    "ground_truth": "Full\u2011time employees get 20 days of paid annual leave each year. They can carry over up to 5 unused days to the next year, but any days left after that will expire on March 31.",
+    "reference_contexts": [
+      "NovaTech Company Rules \u2014 Paid Annual Leave: Full-time employees receive 20 days of paid annual leave per year. Up to 5 unused days can be carried over into the next year, and any remaining days expire on March 31.\n\nNovaTech Company Rules \u2014 Sick & Personal Leave: Employees receive 10 paid sick days per year. A doctor's note is only required if an employee is absent for more than 3 consecutive workdays.\n\nNovaTech Company Rules \u2014 Work From Home (WFH): NovaTech follows a hybrid schedule. Employees work from the office on Tuesdays and Wednesdays, and may work from home on Mondays, Thursdays, and Fridays."
+    ],
+    "synthesizer_name": "single_hop_specifc_query_synthesizer"
+  },
+  {
+    "question": "What rules for working hours at NovaTech Company?",
+    "ground_truth": "NovaTech Company Rules \u2014 Core Working Hours: Standard working hours are 9:30 AM to 6:00 PM local time, Monday through Friday. All employees must be reachable on Slack during core collaboration hours from 10:30 AM to 3:30 PM.",
+    "reference_contexts": [
+      "NovaTech Company Rules \u2014 Core Working Hours: Standard working hours are 9:30 AM to 6:00 PM local time, Monday through Friday. All employees must be reachable on Slack during core collaboration hours from 10:30 AM to 3:30 PM.\n\nNovaTech Company Rules \u2014 Laptop & Home-Office Stipend: Every new full-time hire receives a company-issued MacBook Pro plus a one-time $800 home-office stipend during their first 60 days to buy a monitor, chair, or desk.\n\nNovaTech Company Rules \u2014 Monthly Internet Reimbursement: Remote and hybrid employees can claim up to $60 per month for home internet by uploading their monthly broadband bill to Expensify."
+    ],
+    "synthesizer_name": "single_hop_specifc_query_synthesizer"
+  },
+  {
+    "question": "NovaTech remote/hybrid work days and laptop security policy?",
+    "ground_truth": "NovaTech\u2019s hybrid schedule requires employees to be in the office on Tuesdays and Wednesdays, and they may work from home on Mondays, Thursdays, and Fridays. Remote and hybrid employees can claim up to $60 per month for home internet. For security, all company laptops must have disk encryption and two\u2011factor authentication enabled at all times, and employees must rotate their SSO password every 180 days.",
+    "reference_contexts": [
+      "<1-hop>\n\nNovaTech Company Rules \u2014 Core Working Hours: Standard working hours are 9:30 AM to 6:00 PM local time, Monday through Friday. All employees must be reachable on Slack during core collaboration hours from 10:30 AM to 3:30 PM.\n\nNovaTech Company Rules \u2014 Laptop & Home-Office Stipend: Every new full-time hire receives a company-issued MacBook Pro plus a one-time $800 home-office stipend during their first 60 days to buy a monitor, chair, or desk.\n\nNovaTech Company Rules \u2014 Monthly Internet Reimbursement: Remote and hybrid employees can claim up to $60 per month for home internet by uploading their monthly broadband bill to Expensify.",
+      "<2-hop>\n\nNovaTech Company Rules \u2014 Paid Annual Leave: Full-time employees receive 20 days of paid annual leave per year. Up to 5 unused days can be carried over into the next year, and any remaining days expire on March 31.\n\nNovaTech Company Rules \u2014 Sick & Personal Leave: Employees receive 10 paid sick days per year. A doctor's note is only required if an employee is absent for more than 3 consecutive workdays.\n\nNovaTech Company Rules \u2014 Work From Home (WFH): NovaTech follows a hybrid schedule. Employees work from the office on Tuesdays and Wednesdays, and may work from home on Mondays, Thursdays, and Fridays.",
+      "<3-hop>\n\nNovaTech Company Rules \u2014 Business Travel & Meal Reimbursement: All travel expense receipts must be submitted in Expensify within 14 days of returning from a trip. Daily meal reimbursement is capped at $65 per day.\n\nNovaTech Company Rules \u2014 Learning & Training Budget: Each full-time employee gets an annual $1,200 learning budget for books, online courses, or technical certifications. Unused funds do not roll over to the next year.\n\nNovaTech Company Rules \u2014 Security & Password Policy: Company laptops must have disk encryption and two-factor authentication (2FA) enabled at all times. Employees must rotate their SSO password every 180 days."
+    ],
+    "synthesizer_name": "multi_hop_abstract_query_synthesizer"
+  },
+  {
+    "question": "What are the detailed NovaTech Company Rules regarding remote/hybrid work, including core working hours, laptop and home\u2011office stipend, monthly internet reimbursement, paid annual leave, sick and personal leave, and the specific hybrid schedule specifying which days employees work from the office versus from home?",
+    "ground_truth": "NovaTech\u2019s remote/hybrid work policy is outlined in several company rules:\n\n\u2022 Core Working Hours: Employees must work from 9:30\u202fAM to 6:00\u202fPM local time, Monday through Friday. During the core collaboration window of 10:30\u202fAM to 3:30\u202fPM, all staff must be reachable on Slack.\n\n\u2022 Laptop & Home\u2011Office Stipend: Every new full\u2011time hire receives a company\u2011issued MacBook\u202fPro and a one\u2011time $800 stipend during the first 60 days to purchase a monitor, chair, or desk.\n\n\u2022 Monthly Internet Reimbursement: Remote and hybrid employees can claim up to $60 per month for home internet by uploading their broadband bill to Expensify.\n\n\u2022 Paid Annual Leave: Full\u2011time employees receive 20 days of paid annual leave per year. Up to 5 unused days may be carried over into the next year; any remaining days expire on March\u202f31.\n\n\u2022 Sick & Personal Leave: Employees receive 10 paid sick days per year. A doctor\u2019s note is required only if an employee is absent for more than three consecutive workdays.\n\n\u2022 Work From Home (WFH) / Hybrid Schedule: NovaTech follows a hybrid schedule. Employees work from the office on Tuesdays and Wednesdays, and may work from home on Mondays, Thursdays, and Fridays.",
+    "reference_contexts": [
+      "<1-hop>\n\nNovaTech Company Rules \u2014 Core Working Hours: Standard working hours are 9:30 AM to 6:00 PM local time, Monday through Friday. All employees must be reachable on Slack during core collaboration hours from 10:30 AM to 3:30 PM.\n\nNovaTech Company Rules \u2014 Laptop & Home-Office Stipend: Every new full-time hire receives a company-issued MacBook Pro plus a one-time $800 home-office stipend during their first 60 days to buy a monitor, chair, or desk.\n\nNovaTech Company Rules \u2014 Monthly Internet Reimbursement: Remote and hybrid employees can claim up to $60 per month for home internet by uploading their monthly broadband bill to Expensify.",
+      "<2-hop>\n\nNovaTech Company Rules \u2014 Paid Annual Leave: Full-time employees receive 20 days of paid annual leave per year. Up to 5 unused days can be carried over into the next year, and any remaining days expire on March 31.\n\nNovaTech Company Rules \u2014 Sick & Personal Leave: Employees receive 10 paid sick days per year. A doctor's note is only required if an employee is absent for more than 3 consecutive workdays.\n\nNovaTech Company Rules \u2014 Work From Home (WFH): NovaTech follows a hybrid schedule. Employees work from the office on Tuesdays and Wednesdays, and may work from home on Mondays, Thursdays, and Fridays."
+    ],
+    "synthesizer_name": "multi_hop_abstract_query_synthesizer"
+  },
+  {
+    "question": "What is NovaTech's free lunch menu?",
+    "ground_truth": "The document does not mention this.",
+    "reference_contexts": [],
+    "synthesizer_name": "manual_out_of_scope"
+  }
+]

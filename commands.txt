@@ -1,0 +1,17 @@
+source venv/bin/activate && python -c '
+import os, sys, chromadb
+from pathlib import Path
+from dotenv import load_dotenv
+from langchain_groq import ChatGroq
+from langchain_huggingface import HuggingFaceEmbeddings
+
+load_dotenv()
+q = " ".join(sys.argv[1:])
+paragraphs = [p.strip() for p in Path("knowledge_base.txt").read_text().split("\n\n") if p.strip()]
+embed = HuggingFaceEmbeddings(model_name="BAAI/bge-small-en-v1.5")
+db = chromadb.Client().create_collection(name="test")
+db.add(ids=[f"p{i}" for i in range(len(paragraphs))], documents=paragraphs, embeddings=embed.embed_documents(paragraphs))
+
+chunks = db.query(query_embeddings=[embed.embed_query(q)], n_results=2)["documents"][0]
+llm = ChatGroq(model=os.getenv("GROQ_GEN_MODEL", "openai/gpt-oss-20b"), api_key=os.environ["GROQ_API_KEY"], temperature=0)
+ans = llm.invoke(f"Answer using ONLY the context below. If not mentioned, say \"The document does not mention this.\"\n\nContext:\n{chr(10).join(chunks)}\n\nQuestion: {q}").content.strip()

@@ -1,0 +1,17 @@
+NovaTech Company Rules — Paid Annual Leave: Full-time employees receive 20 days of paid annual leave per year. Up to 5 unused days can be carried over into the next year, and any remaining days expire on March 31.
+
+NovaTech Company Rules — Sick & Personal Leave: Employees receive 10 paid sick days per year. A doctor's note is only required if an employee is absent for more than 3 consecutive workdays.
+
+NovaTech Company Rules — Work From Home (WFH): NovaTech follows a hybrid schedule. Employees work from the office on Tuesdays and Wednesdays, and may work from home on Mondays, Thursdays, and Fridays.
+
+NovaTech Company Rules — Core Working Hours: Standard working hours are 9:30 AM to 6:00 PM local time, Monday through Friday. All employees must be reachable on Slack during core collaboration hours from 10:30 AM to 3:30 PM.
+
+NovaTech Company Rules — Laptop & Home-Office Stipend: Every new full-time hire receives a company-issued MacBook Pro plus a one-time $800 home-office stipend during their first 60 days to buy a monitor, chair, or desk.
+
+NovaTech Company Rules — Monthly Internet Reimbursement: Remote and hybrid employees can claim up to $60 per month for home internet by uploading their monthly broadband bill to Expensify.
+
+NovaTech Company Rules — Business Travel & Meal Reimbursement: All travel expense receipts must be submitted in Expensify within 14 days of returning from a trip. Daily meal reimbursement is capped at $65 per day.
+
+NovaTech Company Rules — Learning & Training Budget: Each full-time employee gets an annual $1,200 learning budget for books, online courses, or technical certifications. Unused funds do not roll over to the next year.
+
+NovaTech Company Rules — Security & Password Policy: Company laptops must have disk encryption and two-factor authentication (2FA) enabled at all times. Employees must rotate their SSO password every 180 days.
